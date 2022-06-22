@@ -12,7 +12,7 @@ There are 2 aim methods for hitscan aimbot:
 
 Smooth is not worth implementing for projectile aimbot as it is pSilent, which means it's invisible to spectators and demo recordings.
 
-Priority hitbox lets you choose what area of the players body to always aim at if available. Auto will choose a suitable option based on the weapon you're using (i.e. head for huntsman soldier)
+Priority hitbox lets you choose what area of the players body to always aim at if available. Auto will choose a suitable option based on the weapon you're using (i.e. head for huntsman sniper)
 
 Allowed hitboxes controls what hitboxes the aimbot is allowed to even consider shooting at.
 
