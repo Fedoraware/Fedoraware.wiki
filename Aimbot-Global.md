@@ -1,5 +1,7 @@
 The global settings for aimbot dictate how all 3 types of aimbot work (Hitscan, Projectile, Melee)
 
+
+
 The master switch toggles on all aimbot functionality.
 
 The aimbot key lets you change which key you need to hold in order to use the aimbot.
