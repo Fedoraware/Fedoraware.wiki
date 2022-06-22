@@ -1,11 +1,11 @@
 Aimbot
-* Global
-* Hitscan
-* Projectile
-* Splash prediction
-* Melee
-* Crits
-* Backtrack
+* [Global](https://github.com/tf2cheater2013/Fedoraware/wiki/Global-Aimbot)
+* [Hitscan](https://github.com/tf2cheater2013/Fedoraware/wiki/Hitscan-Aimbot)
+* [Projectile](https://github.com/tf2cheater2013/Fedoraware/wiki/Projectile-aimbot)
+* [Splash prediction](https://github.com/tf2cheater2013/Fedoraware/wiki/Splash-prediction)
+* [Melee](https://github.com/tf2cheater2013/Fedoraware/wiki/Melee-aimbot)
+* [Crits](https://github.com/tf2cheater2013/Fedoraware/wiki/Crits)
+* [Backtrack](https://github.com/tf2cheater2013/Fedoraware/wiki/Backtrack)
 
 Triggerbot
 * Global
