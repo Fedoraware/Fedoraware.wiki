@@ -69,7 +69,7 @@ Misc
 * [Freecam](https://github.com/tf2cheater2013/Fedoraware/wiki/Freecam)
 * Sound
 * Chat
-* Exploits
+* [Exploits](https://github.com/tf2cheater2013/Fedoraware/wiki/Exploits)
 * Party networking
 * Followbot
 
