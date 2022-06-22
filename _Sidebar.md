@@ -4,6 +4,7 @@ Aimbot
 * Projectile
 * Splash prediction
 * Melee
+* Crits
 * Backtrack
 
 Triggerbot
