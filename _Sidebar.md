@@ -64,7 +64,7 @@ Visuals
 * Beams
 
 Misc
-* Freecam
+* [Freecam](https://github.com/tf2cheater2013/Fedoraware/wiki/Freecam)
 * Sound
 * Chat
 * Exploits
