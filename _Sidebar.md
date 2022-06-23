@@ -12,7 +12,7 @@ Aimbot
 Triggerbot
 * Global
 * Auto-shoot
-* Auto-stab
+* [Auto-stab](https://github.com/tf2cheater2013/Fedoraware/wiki/Auto-stab)
 * Auto-detonate
 * Auto-airblast
 * Auto-ubercharge
