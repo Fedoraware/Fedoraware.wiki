@@ -1,5 +1,7 @@
 ## Fedoraware Wiki
 
+* [Installation & Usage](https://github.com/Fedoraware/Fedoraware/wiki/Installation-&-Usage)
+
 Aimbot
 * [Global](https://github.com/tf2cheater2013/Fedoraware/wiki/Global-Aimbot)
 * [Hitscan](https://github.com/tf2cheater2013/Fedoraware/wiki/Hitscan-Aimbot)
